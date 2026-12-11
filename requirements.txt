@@ -1,0 +1,8 @@
+duckdb==1.4.1
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==26.0.0
+scikit-learn==1.9.1
+scipy==1.17.1
+matplotlib==3.11.2
+pycryptodome==4.6.0

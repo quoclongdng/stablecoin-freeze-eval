@@ -1,0 +1,7 @@
+{
+ "rows": 34656,
+ "sha256": "ead4d2d11199e77a6bbfa69abf6cf6cf85ce5fefd08320c0d13ff237a6887fdb",
+ "source": "rpc/events_raw.parquet",
+ "cut_block": 26474105,
+ "cut_date_utc": "2026-11-22"
+}

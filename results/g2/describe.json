@@ -1,0 +1,405 @@
+{
+ "rules": "G2 — DESCRIPTIVE figures needed for the design (no model is run, no model results are viewed).\n    python src/g2_describe.py      → <DATA>/g2/describe.json\nRules fixed BEFORE counting (25/11/2026, recorded in the pre-specified evaluation design):\n- Time T as in G1: USDT = earliest Submission proposing a ban (<= ban time) - 24 hours; USDC/PYUSD (and USDT without a proposal) = freeze time - 24 hours.\n  d_T = UTC day of T. Every figure \"at T\" uses only DAYS < d_T (daily aggregate tables s_tok/s_all/f_all), identically for positives and negatives.\n- Eligible set at T (token k): token-k balance at T >= 1,000 USD AND total transfers of any token on days < d_T >= 5.\n  Secondary version: pooled 3-token balance >= 1,000 USD.\n- Later unfreezing: address with UnBlacklisted/RemovedBlackList/Unfreeze after the first ban, same token.\n- Folds (USDT): USDT positives in the eligible set, ordered by T; the second half is split into 4 consecutive chunks with equal numbers of positives;\n  the start day of each chunk is the start day of the test fold. USDC/PYUSD use the same day boundaries.\n",
+ "positives": {
+  "n_frozen": 3919,
+  "n_eligible_token_balance": 1543,
+  "n_eligible_combined_balance": 1600,
+  "n_ok_balance_token": 2340,
+  "n_ok_hist": 1993,
+  "by_token": [
+   {
+    "token": "PYUSD",
+    "n": 102,
+    "elig": 21,
+    "elig_all": 25,
+    "elig_never_unfrozen": 21
+   },
+   {
+    "token": "USDC",
+    "n": 872,
+    "elig": 168,
+    "elig_all": 212,
+    "elig_never_unfrozen": 113
+   },
+   {
+    "token": "USDT",
+    "n": 2945,
+    "elig": 1354,
+    "elig_all": 1363,
+    "elig_never_unfrozen": 1254
+   }
+  ],
+  "by_token_year": [
+   {
+    "token": "PYUSD",
+    "yr": 2024,
+    "n": 6,
+    "elig": 1
+   },
+   {
+    "token": "PYUSD",
+    "yr": 2025,
+    "n": 62,
+    "elig": 10
+   },
+   {
+    "token": "PYUSD",
+    "yr": 2026,
+    "n": 34,
+    "elig": 10
+   },
+   {
+    "token": "USDC",
+    "yr": 2020,
+    "n": 1,
+    "elig": 0
+   },
+   {
+    "token": "USDC",
+    "yr": 2021,
+    "n": 24,
+    "elig": 4
+   },
+   {
+    "token": "USDC",
+    "yr": 2022,
+    "n": 123,
+    "elig": 4
+   },
+   {
+    "token": "USDC",
+    "yr": 2023,
+    "n": 56,
+    "elig": 14
+   },
+   {
+    "token": "USDC",
+    "yr": 2024,
+    "n": 42,
+    "elig": 16
+   },
+   {
+    "token": "USDC",
+    "yr": 2025,
+    "n": 162,
+    "elig": 40
+   },
+   {
+    "token": "USDC",
+    "yr": 2026,
+    "n": 464,
+    "elig": 90
+   },
+   {
+    "token": "USDT",
+    "yr": 2017,
+    "n": 1,
+    "elig": 0
+   },
+   {
+    "token": "USDT",
+    "yr": 2018,
+    "n": 8,
+    "elig": 3
+   },
+   {
+    "token": "USDT",
+    "yr": 2019,
+    "n": 7,
+    "elig": 2
+   },
+   {
+    "token": "USDT",
+    "yr": 2020,
+    "n": 235,
+    "elig": 32
+   },
+   {
+    "token": "USDT",
+    "yr": 2021,
+    "n": 309,
+    "elig": 98
+   },
+   {
+    "token": "USDT",
+    "yr": 2022,
+    "n": 246,
+    "elig": 74
+   },
+   {
+    "token": "USDT",
+    "yr": 2023,
+    "n": 281,
+    "elig": 156
+   },
+   {
+    "token": "USDT",
+    "yr": 2024,
+    "n": 750,
+    "elig": 335
+   },
+   {
+    "token": "USDT",
+    "yr": 2025,
+    "n": 643,
+    "elig": 350
+   },
+   {
+    "token": "USDT",
+    "yr": 2026,
+    "n": 465,
+    "elig": 304
+   }
+  ],
+  "threshold_flag_1500": false
+ },
+ "usd_at_T": {
+  "all_frozen_token_usd": 3554203850.88346,
+  "eligible_token_usd": 3185965923.632274,
+  "all_frozen_combined_usd": 3630080140.96044,
+  "eligible_combined_usd": 3259826417.526735,
+  "usdt_all_frozen_usd": 2520148131.980216,
+  "usdt_eligible_usd": 2161987544.760795,
+  "eligible_b_tok_quantiles_usd": [
+   {
+    "token": "PYUSD",
+    "q": [
+     5696.063513,
+     35001.0,
+     37940.338528,
+     61988.06770560003
+    ],
+    "mx": 68000.0,
+    "n_gt_1m": 0
+   },
+   {
+    "token": "USDC",
+    "q": [
+     87900.838607,
+     934205.4188732,
+     1584473.57657135,
+     7242497.122464821
+    ],
+    "mx": 957412632.748737,
+    "n_gt_1m": 16
+   },
+   {
+    "token": "USDT",
+    "q": [
+     111500.0,
+     2021030.8835633013,
+     5084541.315549689,
+     20445199.921799984
+    ],
+    "mx": 530554802.410768,
+    "n_gt_1m": 220
+   }
+  ]
+ },
+ "largest_at_freeze": [
+  {
+   "token": "USDT",
+   "yr": 2026,
+   "usd_at_freeze_day": 1998464711.075362,
+   "usd_at_T_token": 0.0,
+   "usd_at_T_combined": 0.0,
+   "n_hist": 0,
+   "elig": false,
+   "later_unfrozen": false,
+   "hours_T_to_freeze": 24.04
+  }
+ ],
+ "largest_at_freeze_exact_bT": 0.0,
+ "lag_T_to_freeze_hours": [
+  {
+   "token": "PYUSD",
+   "q": [
+    24.0,
+    24.0,
+    24.0
+   ],
+   "n_gt_30d": 0
+  },
+  {
+   "token": "USDC",
+   "q": [
+    24.0,
+    24.0,
+    24.0
+   ],
+   "n_gt_30d": 0
+  },
+  {
+   "token": "USDT",
+   "q": [
+    27.56,
+    407.6972222222222,
+    938.0007555555555
+   ],
+   "n_gt_30d": 59
+  }
+ ],
+ "fold_test_starts": [
+  "2024-12-05",
+  "2025-07-04",
+  "2025-12-01",
+  "2026-05-04"
+ ],
+ "fold_counts": [
+  [
+   {
+    "start": "2024-12-05",
+    "end_excl": "2025-07-04",
+    "token": "PYUSD",
+    "n_elig": 2,
+    "usd": 11621.757117
+   },
+   {
+    "start": "2024-12-05",
+    "end_excl": "2025-07-04",
+    "token": "USDC",
+    "n_elig": 20,
+    "usd": 13533244.357087
+   },
+   {
+    "start": "2024-12-05",
+    "end_excl": "2025-07-04",
+    "token": "USDT",
+    "n_elig": 170,
+    "usd": 184055581.606008
+   }
+  ],
+  [
+   {
+    "start": "2025-07-04",
+    "end_excl": "2025-12-01",
+    "token": "PYUSD",
+    "n_elig": 9,
+    "usd": 215466.246713
+   },
+   {
+    "start": "2025-07-04",
+    "end_excl": "2025-12-01",
+    "token": "USDC",
+    "n_elig": 20,
+    "usd": 2554243.91367
+   },
+   {
+    "start": "2025-07-04",
+    "end_excl": "2025-12-01",
+    "token": "USDT",
+    "n_elig": 169,
+    "usd": 196479479.322693
+   }
+  ],
+  [
+   {
+    "start": "2025-12-01",
+    "end_excl": "2026-05-04",
+    "token": "PYUSD",
+    "n_elig": 2,
+    "usd": 4701.92
+   },
+   {
+    "start": "2025-12-01",
+    "end_excl": "2026-05-04",
+    "token": "USDC",
+    "n_elig": 58,
+    "usd": 16670940.518275
+   },
+   {
+    "start": "2025-12-01",
+    "end_excl": "2026-05-04",
+    "token": "USDT",
+    "n_elig": 168,
+    "usd": 55643228.771235
+   }
+  ],
+  [
+   {
+    "start": "2026-05-04",
+    "end_excl": "2026-11-23",
+    "token": "PYUSD",
+    "n_elig": 8,
+    "usd": 37435.86224
+   },
+   {
+    "start": "2026-05-04",
+    "end_excl": "2026-11-23",
+    "token": "USDC",
+    "n_elig": 33,
+    "usd": 978140726.483819
+   },
+   {
+    "start": "2026-05-04",
+    "end_excl": "2026-11-23",
+    "token": "USDT",
+    "n_elig": 170,
+    "usd": 681476327.468607
+   }
+  ]
+ ],
+ "negative_pool_usdt": {
+  "sample_fraction": 0.0500030517578125,
+  "n_days": 567,
+  "pool_per_day_quantiles_in_S": [
+   {
+    "q": [
+     5.0,
+     6169.799999999999,
+     11755.0,
+     16595.4,
+     19957.0
+    ]
+   }
+  ],
+  "pool_by_year_median_in_S": [
+   {
+    "yr": 2018,
+    "med": 5.5,
+    "n_days": 2
+   },
+   {
+    "yr": 2019,
+    "med": 638.0,
+    "n_days": 2
+   },
+   {
+    "yr": 2020,
+    "med": 4324.0,
+    "n_days": 13
+   },
+   {
+    "yr": 2021,
+    "med": 5530.5,
+    "n_days": 38
+   },
+   {
+    "yr": 2022,
+    "med": 6326.0,
+    "n_days": 34
+   },
+   {
+    "yr": 2023,
+    "med": 8980.5,
+    "n_days": 62
+   },
+   {
+    "yr": 2024,
+    "med": 10812.5,
+    "n_days": 124
+   },
+   {
+    "yr": 2025,
+    "med": 13443.5,
+    "n_days": 156
+   },
+   {
+    "yr": 2026,
+    "med": 14979.0,
+    "n_days": 136
+   }
+  ],
+  "days_with_pool_lt_10": 2
+ }
+}

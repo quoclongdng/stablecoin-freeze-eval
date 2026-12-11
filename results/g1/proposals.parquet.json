@@ -1,0 +1,5 @@
+{
+ "rows": 5863,
+ "sha256": "9693850535b5380031d731bca4a7e650309a399f77fd2285bf18f5e16cf4819a",
+ "source": "events.parquet + RPC eth_getTransactionByHash"
+}

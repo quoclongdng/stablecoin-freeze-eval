@@ -1,0 +1,490 @@
+{
+ "counts": [
+  {
+   "token": "MSIG",
+   "type": "confirmation",
+   "n": 16915,
+   "n_addr": 0
+  },
+  {
+   "token": "MSIG",
+   "type": "execution",
+   "n": 5509,
+   "n_addr": 0
+  },
+  {
+   "token": "MSIG",
+   "type": "execution_failure",
+   "n": 71,
+   "n_addr": 0
+  },
+  {
+   "token": "MSIG",
+   "type": "revocation",
+   "n": 22,
+   "n_addr": 0
+  },
+  {
+   "token": "MSIG",
+   "type": "submission",
+   "n": 5863,
+   "n_addr": 0
+  },
+  {
+   "token": "PYUSD",
+   "type": "ban",
+   "n": 175,
+   "n_addr": 168
+  },
+  {
+   "token": "PYUSD",
+   "type": "destroy",
+   "n": 2,
+   "n_addr": 2
+  },
+  {
+   "token": "USDC",
+   "type": "ban",
+   "n": 968,
+   "n_addr": 914
+  },
+  {
+   "token": "USDC",
+   "type": "unban",
+   "n": 228,
+   "n_addr": 198
+  },
+  {
+   "token": "USDT",
+   "type": "ban",
+   "n": 3243,
+   "n_addr": 3233
+  },
+  {
+   "token": "USDT",
+   "type": "destroy",
+   "n": 1313,
+   "n_addr": 1216
+  },
+  {
+   "token": "USDT",
+   "type": "unban",
+   "n": 347,
+   "n_addr": 346
+  }
+ ],
+ "bans_by_year": [
+  {
+   "token": "PYUSD",
+   "yr": 2024,
+   "n": 8
+  },
+  {
+   "token": "PYUSD",
+   "yr": 2025,
+   "n": 74
+  },
+  {
+   "token": "PYUSD",
+   "yr": 2026,
+   "n": 93
+  },
+  {
+   "token": "USDC",
+   "yr": 2020,
+   "n": 1
+  },
+  {
+   "token": "USDC",
+   "yr": 2021,
+   "n": 24
+  },
+  {
+   "token": "USDC",
+   "yr": 2022,
+   "n": 126
+  },
+  {
+   "token": "USDC",
+   "yr": 2023,
+   "n": 60
+  },
+  {
+   "token": "USDC",
+   "yr": 2024,
+   "n": 54
+  },
+  {
+   "token": "USDC",
+   "yr": 2025,
+   "n": 215
+  },
+  {
+   "token": "USDC",
+   "yr": 2026,
+   "n": 488
+  },
+  {
+   "token": "USDT",
+   "yr": 2017,
+   "n": 1
+  },
+  {
+   "token": "USDT",
+   "yr": 2018,
+   "n": 8
+  },
+  {
+   "token": "USDT",
+   "yr": 2019,
+   "n": 7
+  },
+  {
+   "token": "USDT",
+   "yr": 2020,
+   "n": 232
+  },
+  {
+   "token": "USDT",
+   "yr": 2021,
+   "n": 312
+  },
+  {
+   "token": "USDT",
+   "yr": 2022,
+   "n": 250
+  },
+  {
+   "token": "USDT",
+   "yr": 2023,
+   "n": 440
+  },
+  {
+   "token": "USDT",
+   "yr": 2024,
+   "n": 755
+  },
+  {
+   "token": "USDT",
+   "yr": 2025,
+   "n": 657
+  },
+  {
+   "token": "USDT",
+   "yr": 2026,
+   "n": 581
+  }
+ ],
+ "hf_reconcile": [
+  {
+   "token": "USDT",
+   "type": "ban",
+   "hf_max_block": 25919124,
+   "chain": 3108,
+   "hf": 3106,
+   "only_chain": 2,
+   "only_hf": 0,
+   "diff_pct": 0.06
+  },
+  {
+   "token": "USDC",
+   "type": "ban",
+   "hf_max_block": 25826915,
+   "chain": 832,
+   "hf": 832,
+   "only_chain": 0,
+   "only_hf": 0,
+   "diff_pct": 0.0
+  },
+  {
+   "token": "USDT",
+   "type": "destroy",
+   "hf_max_block": 25890354,
+   "chain": 1273,
+   "hf": 1202,
+   "only_chain": 71,
+   "only_hf": 0,
+   "diff_pct": 5.91
+  },
+  {
+   "token": "USDT",
+   "type": "unban",
+   "hf_max_block": 25797593,
+   "chain": 347,
+   "hf": 347,
+   "only_chain": 0,
+   "only_hf": 0,
+   "diff_pct": 0.0
+  },
+  {
+   "token": "USDT",
+   "type": "preban(ban proposals)",
+   "hf": 3205,
+   "chain_ban_proposals_to_same_block": 3203,
+   "hf_matched_by_action": [
+    {
+     "action": "other",
+     "n": 5,
+     "same_target": 0
+    },
+    {
+     "action": "ban",
+     "n": 3200,
+     "same_target": 3182
+    }
+   ],
+   "hf_block_field_equals_submit_block": 3006
+  }
+ ],
+ "unban_rate": [
+  {
+   "token": "PYUSD",
+   "yr": 2024,
+   "n_frozen": 8,
+   "n_unfrozen": 0,
+   "pct": 0.0
+  },
+  {
+   "token": "PYUSD",
+   "yr": 2025,
+   "n_frozen": 74,
+   "n_unfrozen": 0,
+   "pct": 0.0
+  },
+  {
+   "token": "PYUSD",
+   "yr": 2026,
+   "n_frozen": 86,
+   "n_unfrozen": 0,
+   "pct": 0.0
+  },
+  {
+   "token": "USDC",
+   "yr": 2020,
+   "n_frozen": 1,
+   "n_unfrozen": 0,
+   "pct": 0.0
+  },
+  {
+   "token": "USDC",
+   "yr": 2021,
+   "n_frozen": 24,
+   "n_unfrozen": 3,
+   "pct": 12.5
+  },
+  {
+   "token": "USDC",
+   "yr": 2022,
+   "n_frozen": 126,
+   "n_unfrozen": 93,
+   "pct": 73.8
+  },
+  {
+   "token": "USDC",
+   "yr": 2023,
+   "n_frozen": 60,
+   "n_unfrozen": 1,
+   "pct": 1.7
+  },
+  {
+   "token": "USDC",
+   "yr": 2024,
+   "n_frozen": 54,
+   "n_unfrozen": 4,
+   "pct": 7.4
+  },
+  {
+   "token": "USDC",
+   "yr": 2025,
+   "n_frozen": 170,
+   "n_unfrozen": 13,
+   "pct": 7.6
+  },
+  {
+   "token": "USDC",
+   "yr": 2026,
+   "n_frozen": 479,
+   "n_unfrozen": 84,
+   "pct": 17.5
+  },
+  {
+   "token": "USDT",
+   "yr": 2017,
+   "n_frozen": 1,
+   "n_unfrozen": 1,
+   "pct": 100.0
+  },
+  {
+   "token": "USDT",
+   "yr": 2018,
+   "n_frozen": 8,
+   "n_unfrozen": 0,
+   "pct": 0.0
+  },
+  {
+   "token": "USDT",
+   "yr": 2019,
+   "n_frozen": 7,
+   "n_unfrozen": 0,
+   "pct": 0.0
+  },
+  {
+   "token": "USDT",
+   "yr": 2020,
+   "n_frozen": 232,
+   "n_unfrozen": 8,
+   "pct": 3.4
+  },
+  {
+   "token": "USDT",
+   "yr": 2021,
+   "n_frozen": 308,
+   "n_unfrozen": 47,
+   "pct": 15.3
+  },
+  {
+   "token": "USDT",
+   "yr": 2022,
+   "n_frozen": 250,
+   "n_unfrozen": 13,
+   "pct": 5.2
+  },
+  {
+   "token": "USDT",
+   "yr": 2023,
+   "n_frozen": 438,
+   "n_unfrozen": 144,
+   "pct": 32.9
+  },
+  {
+   "token": "USDT",
+   "yr": 2024,
+   "n_frozen": 754,
+   "n_unfrozen": 30,
+   "pct": 4.0
+  },
+  {
+   "token": "USDT",
+   "yr": 2025,
+   "n_frozen": 656,
+   "n_unfrozen": 29,
+   "pct": 4.4
+  },
+  {
+   "token": "USDT",
+   "yr": 2026,
+   "n_frozen": 579,
+   "n_unfrozen": 73,
+   "pct": 12.6
+  }
+ ],
+ "lag_hours_usdt_ban": [
+  {
+   "n": 3339,
+   "n_exec": 3243,
+   "q": [
+    0.16,
+    0.76,
+    3.6766666666666667,
+    16.424999999999997,
+    336.49455555555556
+   ],
+   "share_lt_24h": 0.7915510329941412,
+   "share_lt_1h": 0.28522972556275056
+  }
+ ],
+ "lag_by_year": [
+  {
+   "yr": 2017,
+   "n": 1,
+   "med_h": 0.0275
+  },
+  {
+   "yr": 2018,
+   "n": 8,
+   "med_h": 2060.0025
+  },
+  {
+   "yr": 2019,
+   "n": 7,
+   "med_h": 9.693888888888889
+  },
+  {
+   "yr": 2020,
+   "n": 235,
+   "med_h": 1.2502777777777778
+  },
+  {
+   "yr": 2021,
+   "n": 316,
+   "med_h": 118.43763888888888
+  },
+  {
+   "yr": 2022,
+   "n": 246,
+   "med_h": 383.75166666666667
+  },
+  {
+   "yr": 2023,
+   "n": 438,
+   "med_h": 5.231666666666667
+  },
+  {
+   "yr": 2024,
+   "n": 754,
+   "med_h": 4.623333333333333
+  },
+  {
+   "yr": 2025,
+   "n": 657,
+   "med_h": 2.6766666666666667
+  },
+  {
+   "yr": 2026,
+   "n": 581,
+   "med_h": 0.48333333333333334
+  }
+ ],
+ "usdt_ban_with_proposal": [
+  {
+   "n_ban": 3243,
+   "n_with_prop": 3243
+  }
+ ],
+ "batch_top10_share_all_frozen": [
+  {
+   "n_frozen": 3919,
+   "top10": 817,
+   "top10_days": [
+    "2026-07-01:133",
+    "2020-10-26:121",
+    "2021-03-17:106",
+    "2026-03-23:79",
+    "2024-07-10:78",
+    "2022-10-06:69",
+    "2022-11-10:62",
+    "2024-10-28:57",
+    "2025-11-04:57",
+    "2025-02-28:55"
+   ]
+  }
+ ],
+ "ofac": {
+  "n_ofac_0x": 127,
+  "overlap_frozen": 127,
+  "overlap_by_token": [
+   {
+    "token": "USDC",
+    "n": 127
+   },
+   {
+    "token": "PYUSD",
+    "n": 62
+   },
+   {
+    "token": "USDT",
+    "n": 127
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "n_pos": [
+  [
+   "USDC",
+   168
+  ],
+  [
+   "USDT",
+   1354
+  ]
+ ],
+ "neg_levels_USDT": {
+  "1": 13260,
+  "2": 257,
+  "3": 4,
+  "short": 19
+ },
+ "neg_later_frozen_beyond_30d_USDT": 16,
+ "pool_rows_USDT": 6754214,
+ "neg_levels_USDC": {
+  "1": 1680,
+  "2": 0,
+  "3": 0,
+  "short": 0
+ },
+ "neg_later_frozen_beyond_30d_USDC": 0,
+ "pool_rows_USDC": 758120,
+ "n_pairs": [
+  [
+   "USDC",
+   "base",
+   122000
+  ],
+  [
+   "USDC",
+   "neg",
+   1680
+  ],
+  [
+   "USDC",
+   "pos",
+   168
+  ],
+  [
+   "USDT",
+   "base",
+   610000
+  ],
+  [
+   "USDT",
+   "neg",
+   13521
+  ],
+  [
+   "USDT",
+   "pos",
+   1354
+  ]
+ ],
+ "n_unique_address_day": 745902,
+ "n_ff_edges": 1011,
+ "n_groups": 615,
+ "largest_group": 1739
+}

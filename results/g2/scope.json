@@ -1,0 +1,63 @@
+{
+ "n_frozen": 3919,
+ "crosstab_all": [
+  {
+   "is_new": false,
+   "eligible": false,
+   "n": 361
+  },
+  {
+   "is_new": false,
+   "eligible": true,
+   "n": 1186
+  },
+  {
+   "is_new": true,
+   "eligible": false,
+   "n": 2036
+  },
+  {
+   "is_new": true,
+   "eligible": true,
+   "n": 336
+  }
+ ],
+ "by_token": [
+  {
+   "token": "PYUSD",
+   "n": 102,
+   "n_new": 68,
+   "n_elig": 0,
+   "n_inelig": 102,
+   "inelig_new": 68,
+   "inelig_hist_only": 0,
+   "inelig_old_lowbal": 34,
+   "elig_but_new": 0
+  },
+  {
+   "token": "USDC",
+   "n": 872,
+   "n_new": 555,
+   "n_elig": 168,
+   "n_inelig": 704,
+   "inelig_new": 527,
+   "inelig_hist_only": 0,
+   "inelig_old_lowbal": 177,
+   "elig_but_new": 28
+  },
+  {
+   "token": "USDT",
+   "n": 2945,
+   "n_new": 1749,
+   "n_elig": 1354,
+   "n_inelig": 1591,
+   "inelig_new": 1441,
+   "inelig_hist_only": 0,
+   "inelig_old_lowbal": 150,
+   "elig_but_new": 308
+  }
+ ],
+ "note": "is_new per g1_criteria (n<5 before day T or first transfer within 30 days); eligible = positive present in g2/pairs.parquet (token-k balance at T >= 1,000 USD and >= 5 transfers). inelig_old_lowbal = has history, not 'new', but token-k balance < 1,000.",
+ "share_new": 0.6053,
+ "share_ineligible": 0.6116
+}
