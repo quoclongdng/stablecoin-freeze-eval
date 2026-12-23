@@ -1,0 +1,9 @@
+{
+ "n_rows": 4496959,
+ "n_days": 305,
+ "per_day_median": 14694.0,
+ "old_base_rows": 610000,
+ "matched_rows": 610000,
+ "mismatched_cells": {},
+ "seconds": 386
+}

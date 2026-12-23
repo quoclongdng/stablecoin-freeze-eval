@@ -1,0 +1,1 @@
+[{"fold": 1, "logreg_C": 0.01, "gbdt_iter": 42}, {"fold": 2, "logreg_C": 0.01, "gbdt_iter": 33}, {"fold": 3, "logreg_C": 0.01, "gbdt_iter": 31}, {"fold": 4, "logreg_C": 0.01, "gbdt_iter": 28}]

@@ -10,6 +10,7 @@ This is the public release repository, migrated from the author's internal devel
 
 - Ethereum logs and transfers: AWS Public Blockchain Data, `s3://aws-public-blockchain/v1.0/eth` (anonymous access).
 - Freeze and blacklist events: public Ethereum JSON-RPC (`eth_getLogs`), cross-checked against the AWS logs on every day with an event.
+- Contract bytecode for the short-queue check: public Ethereum JSON-RPC (`eth_getCode`).
 - OFAC SDN list (public), used only to count overlaps.
 
 Labels come only from on-chain events. Etherscan and commercial labelling services are not used at any step.
@@ -40,9 +41,14 @@ Run from the repository root. Outputs go to `$PAPER13_DATA`.
 | 6. Sample and features | `python src/g2_describe.py`; `python src/g2_build.py` | `g2/pairs.parquet`, `g2/build.json` |
 | 7. Primary evaluation | `python src/g2_run.py` (`--dump` to save scores) | `g2/results.json` |
 | 8. Robustness and exploratory analyses | `python src/g2_robust.py`; `python src/g2_extra.py`; `python src/g2_scope.py`; `python src/g2_ci.py` | `g2/robust.json`, `extra.json`, `scope.json`, `ci_extra.json` |
-| 9. Figure 2 | `python src/fig_budget_curve.py` | `figures/Fig2_budget_curve.*` |
+| 9. Value-aligned decision rules | `python src/g2_run.py --dump`; `python src/g2_rules.py`; `python src/g2_rules_caps.py`; `python src/g2_rules_coef.py` | `g2/rules.json`, `rules_caps.json`, `rules_coef.json` |
+| 10. Dense base-rate set (full 5% sample) | `python src/g2_dense.py`; `python src/g2_rules_dense.py` | `g2/base_dense.json`, `g2/rules_dense.json` |
+| 11. Contracts at the top of the queue | `python src/g2_contracts.py`; `python src/g2_rules_dense.py --eval` | `g2/rules_dense.json` (keys `eoa_*`) |
+| 12. Figure 2 | `python src/fig_budget_curve.py` | `figures/Fig2_budget_curve.*` |
 
-The extraction steps read several hundred days of remote data and take many hours; steps 6–9 take minutes once the tables exist.
+The extraction steps read several hundred days of remote data and take many hours; steps 6–12 take minutes once the tables exist (step 10 needs about 36 GB of memory). Step 11 queries the latest block, so the set of contracts can change slightly over time; the hash of the table we used is in `results/SHA256SUMS.txt`.
+
+In `results/g2/rules_dense.json`, keys starting with `all_` use every candidate and keys starting with `eoa_` exclude identified contracts; `*_odds_ev` are the prior-shift variants.
 
 ## Contents
 
