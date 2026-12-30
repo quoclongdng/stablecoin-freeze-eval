@@ -40,7 +40,7 @@ Run from the repository root. Outputs go to `$PAPER13_DATA`.
 | 5. Descriptive statistics and checks | `python src/g1_stats_events.py`; `python src/g1_criteria.py`; `python src/g1_validate.py` | `g1/stats_events.json`, `g1/validate.json` |
 | 6. Sample and features | `python src/g2_describe.py`; `python src/g2_build.py` | `g2/pairs.parquet`, `g2/build.json` |
 | 7. Primary evaluation | `python src/g2_run.py` (`--dump` to save scores) | `g2/results.json` |
-| 8. Robustness and exploratory analyses | `python src/g2_robust.py`; `python src/g2_extra.py`; `python src/g2_scope.py`; `python src/g2_ci.py` | `g2/robust.json`, `extra.json`, `scope.json`, `ci_extra.json` |
+| 8. Robustness and exploratory analyses | `python src/g2_robust.py`; `python src/g2_extra.py`; `python src/g2_scope.py`; `python src/g2_ci.py`; `python src/g2_purge_sens.py` | `g2/robust.json`, `extra.json`, `scope.json`, `ci_extra.json`, `purge_sens.json` |
 | 9. Value-aligned decision rules | `python src/g2_run.py --dump`; `python src/g2_rules.py`; `python src/g2_rules_caps.py`; `python src/g2_rules_coef.py` | `g2/rules.json`, `rules_caps.json`, `rules_coef.json` |
 | 10. Dense base-rate set (full 5% sample) | `python src/g2_dense.py`; `python src/g2_rules_dense.py` | `g2/base_dense.json`, `g2/rules_dense.json` |
 | 11. Contracts at the top of the queue | `python src/g2_contracts.py`; `python src/g2_rules_dense.py --eval` | `g2/rules_dense.json` (keys `eoa_*`) |
