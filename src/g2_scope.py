@@ -1,5 +1,5 @@
 """Scope cross-table: "new" addresses (G1 definition) × eligible for G2 evaluation (positive present in pairs.parquet).
-Answers a reviewer comment: is the 60.5% "new" consistent with the share not eligible for forecasting?
+Checks whether the 60.5% "new" share is consistent with the share not eligible for forecasting.
     python src/g2_scope.py   → <DATA>/g2/scope.json
 No definition is changed; only recounting. The "new" definition is copied verbatim from g1_criteria.py.
 """
